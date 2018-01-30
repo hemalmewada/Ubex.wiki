@@ -120,3 +120,5 @@ If you notice, the first 2 steps don’t require you to be online at all. If you
 Another safe solution is to use a hardware wallet such as Ledger or Trezor. These wallets store your private key and the code to sign the transaction is programmed in to the hardware itself. They need to be connected to the internet only to publish your signed transaction.
 
 Hopefully this gave you a better idea of how Ethereum transactions work. 
+
+Source: https://medium.com/blockchannel/life-cycle-of-an-ethereum-transaction-e5c66bae0f6e
