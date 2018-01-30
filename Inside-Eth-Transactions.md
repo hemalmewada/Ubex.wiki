@@ -102,5 +102,4 @@ Mist, one of Ethereum’s client https://github.com/ethereum/mist/releases
 Solidity http://solidity.readthedocs.io/en/latest/
 Web3 api https://github.com/ethereum/wiki/wiki/JavaScript-API
 Community discussions https://www.reddit.com/r/ethereum/
-Sourcing https://medium.com/blockchannel/life-cycle-of-an-ethereum-transaction-e5c66bae0f6e
-
+Source: https://medium.com/@codetractio/inside-an-ethereum-transaction-fa94ffca912f
